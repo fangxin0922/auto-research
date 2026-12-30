@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auto Research"
+  short_description: "Audit research citations, numbers, and claims"
+  default_prompt: "Use $auto-research to check each citation, number, and claim in my manuscript through PubMed, Scite, and the publisher in that order."
